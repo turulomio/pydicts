@@ -22,8 +22,8 @@ latex = [  "pylatex >=1.4.2,<2.0.0" ]
 [tool.poetry.group.dev.dependencies]
 pytest = ">=9.2.0"
 poethepoet = ">=0.49.0"
-coverage = ">=7.17.3"
-jupyter-book = ">=2.1.7"
+coverage = ">=7.18.0"
+jupyter-book = ">=2.2.0"
 
 [tool.coverage.run]
 source = ["pydicts"]
